@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>SAGA SMP — Minecraft Bedrock Hosting</title>
+<style>
+:root{--bg:#090909;--panel:#121212;--panel2:#171717;--gold:#d7ad55;--gold2:#f1d28b;--muted:#a5a5a5;--line:#29251c;--white:#f5f3ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#090909eF;border-bottom:1px solid #28231a;backdrop-filter:blur(12px)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:21px;font-weight:900;letter-spacing:2px}.brand span{color:var(--gold)}.links{display:flex;gap:27px;color:#c7c3bb;font-size:13px}.links a:hover{color:var(--gold)}.navbtn,.btn{border:1px solid var(--gold);padding:11px 17px;border-radius:7px;color:#111;background:var(--gold);font-weight:800;font-size:13px;cursor:pointer;display:inline-block}.navbtn:hover,.btn:hover{background:var(--gold2)}.btn.secondary{background:transparent;color:var(--gold)}.hero{padding:88px 0 76px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 35%,#6d4b171f,transparent 45%),linear-gradient(130deg,#0b0b0b,#11100d 60%,#090909)}.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #d7ad551c;border-radius:50%;right:-120px;top:20px;box-shadow:0 0 0 35px #d7ad5508,0 0 0 75px #d7ad5505}.eyebrow{color:var(--gold);font-size:11px;font-weight:900;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(39px,7vw,68px);line-height:1.04;max-width:720px;margin:17px 0}.hero h1 em{font-style:normal;color:var(--gold)}.lead{color:#b7b4ad;max-width:570px;line-height:1.8;font-size:15px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-note{margin-top:35px;color:#8e8b84;font-size:12px}.hero-note b{color:var(--gold2)}section{padding:72px 0}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:clamp(27px,4vw,38px);margin:10px 0}.section-head p{color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#171717,#101010);border:1px solid #302a1d;border-radius:12px;padding:24px;position:relative}.card.featured{border-color:var(--gold);box-shadow:0 0 30px #d7ad5510}.tag{font-size:10px;color:#17130a;background:var(--gold);font-weight:900;letter-spacing:1px;padding:6px 9px;border-radius:4px;display:inline-block}.card h3{font-size:20px;margin:16px 0 6px}.price{font-size:29px;font-weight:900;color:var(--gold2);margin:18px 0 3px}.price small{font-size:12px;color:var(--muted);font-weight:500}.spec{color:#c6c1b6;font-size:13px;line-height:2.1;margin:17px 0 22px;padding:0;list-style:none}.spec li:before{content:"✓";color:var(--gold);margin-right:9px}.card .btn{width:100%;text-align:center}.notice{margin:22px auto 0;max-width:780px;text-align:center;color:#89857d;font-size:12px;line-height:1.7}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:22px;border:1px solid #29251c;border-radius:10px;background:#111}.ico{color:var(--gold);font-size:23px}.feature h3{font-size:16px;margin:12px 0 7px}.feature p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.step{border-left:2px solid var(--gold);padding:5px 0 5px 16px}.step strong{color:var(--gold);font-size:12px;letter-spacing:1px}.step h3{font-size:15px;margin:8px 0}.step p{font-size:12px;color:var(--muted);line-height:1.6;margin:0}.faq{max-width:780px;margin:auto}.faq details{border-bottom:1px solid #2b281f;padding:17px 3px}.faq summary{cursor:pointer;font-weight:700;font-size:14px}.faq p{color:var(--muted);font-size:13px;line-height:1.7}footer{border-top:1px solid #28231a;padding:30px 0;color:#888;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.modal{display:none;position:fixed;inset:0;background:#000b;z-index:10;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.modalbox{background:#151515;border:1px solid var(--gold);border-radius:12px;padding:25px;max-width:430px;width:100%}.modalbox h3{margin-top:0}.modalbox p{color:#bbb;font-size:13px;line-height:1.7}.close{float:right;background:none;border:0;color:#ddd;font-size:22px;cursor:pointer}.pill{display:inline-block;border:1px solid #5a4928;border-radius:30px;padding:6px 10px;color:var(--gold2);font-size:11px;margin:3px 3px 3px 0}
+@media(max-width:760px){.links{display:none}.grid,.features{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{padding:66px 0}.nav{height:65px}}@media(max-width:420px){.steps{grid-template-columns:1fr}.navbtn{padding:9px 11px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">SAGA<span>SMP</span></a><nav class="links"><a href="#paket">Paket</a><a href="#fitur">Fitur</a><a href="#cara">Cara Kerja</a><a href="#faq">FAQ</a></nav><a class="navbtn" href="#paket">Lihat Paket</a></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Premium Minecraft Bedrock Hosting</div>
+<h1>Bangun dunia.<br><em>Main tanpa batas.</em></h1>
+<p class="lead">Hosting Minecraft Bedrock untuk komunitas dan teman-temanmu. Kelola dunia permainan dengan mudah melalui layanan SAGA SMP.</p>
+<div class="actions"><a class="btn" href="#paket">Jelajahi Paket</a><a class="btn secondary" href="#fitur">Pelajari Fitur</a></div>
+<div class="hero-note"><b>BEDROCK EDITION</b> &nbsp;·&nbsp; Rancangan layanan hosting independen</div>
+</div></section>
+<section id="paket"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Pilihan Paket</div><h2>Pilih kapasitas servermu</h2><p>Paket contoh untuk rancangan awal SAGA SMP.</p></div>
+<div class="grid">
+<article class="card"><span class="pill">PEMULA</span><h3>Starter</h3><div class="price">Rp15.000 <small>/ bulan*</small></div><ul class="spec"><li>RAM 2 GB</li><li>Penyimpanan SSD 5 GB</li><li>1 server Bedrock</li><li>Panel pengelolaan</li></ul><button class="btn secondary" onclick="showPlan('Starter')">Pilih Starter</button></article>
+<article class="card featured"><span class="tag">REKOMENDASI</span><h3>Pro</h3><div class="price">Rp30.000 <small>/ bulan*</small></div><ul class="spec"><li>RAM 4 GB</li><li>Penyimpanan SSD 10 GB</li><li>1 server Bedrock</li><li>Panel pengelolaan</li></ul><button class="btn" onclick="showPlan('Pro')">Pilih Pro</button></article>
+<article class="card"><span class="pill">KOMUNITAS</span><h3>Ultimate</h3><div class="price">Rp50.000 <small>/ bulan*</small></div><ul class="spec"><li>RAM 6 GB</li><li>Penyimpanan SSD 15 GB</li><li>1 server Bedrock</li><li>Panel pengelolaan</li></ul><button class="btn secondary" onclick="showPlan('Ultimate')">Pilih Ultimate</button></article>
+</div>
+<p class="notice">*Harga di atas hanya contoh rancangan, belum merupakan penawaran aktif. Server, kapasitas, pembayaran, dan aktivasi otomatis belum terhubung. Harga final harus dihitung setelah biaya infrastruktur diketahui.</p>
+</div></section>
+<section id="fitur"><div class="wrap"><div class="section-head"><div class="eyebrow">Dibuat untuk pemain</div><h2>Semua kebutuhan server dalam satu panel</h2><p>Fitur yang direncanakan untuk versi operasional.</p></div>
+<div class="features">
+<div class="feature"><div class="ico">◈</div><h3>Kontrol Server</h3><p>Rencana tombol Start, Stop, dan Restart untuk mengelola server.</p></div>
+<div class="feature"><div class="ico">⌘</div><h3>Console</h3><p>Pantau log dan jalankan perintah server melalui panel.</p></div>
+<div class="feature"><div class="ico">▤</div><h3>File Manager</h3><p>Kelola file dunia, konfigurasi, dan berkas server.</p></div>
+<div class="feature"><div class="ico">♙</div><h3>Akun Pelanggan</h3><p>Setiap pelanggan nantinya memiliki akun dan server masing-masing.</p></div>
+<div class="feature"><div class="ico">◷</div><h3>Status Server</h3><p>Informasi status, penggunaan RAM, dan masa aktif paket.</p></div>
+<div class="feature"><div class="ico">◇</div><h3>Bedrock Edition</h3><p>Fokus pada server Minecraft Bedrock untuk perangkat yang didukung.</p></div>
+</div></div></section>
+<section id="cara"><div class="wrap"><div class="section-head"><div class="eyebrow">Alur Layanan</div><h2>Dari order sampai bermain</h2><p>Alur yang akan diaktifkan setelah backend siap.</p></div>
+<div class="steps"><div class="step"><strong>01 / ORDER</strong><h3>Pilih paket</h3><p>Pelanggan memilih kapasitas server.</p></div><div class="step"><strong>02 / PAYMENT</strong><h3>Pembayaran</h3><p>Sistem memverifikasi pembayaran.</p></div><div class="step"><strong>03 / DEPLOY</strong><h3>Server dibuat</h3><p>Server Bedrock disiapkan otomatis.</p></div><div class="step"><strong>04 / PLAY</strong><h3>Mulai bermain</h3><p>Pelanggan menerima detail koneksi server.</p></div></div></div></section>
+<section id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">Pertanyaan Umum</div><h2>FAQ</h2></div><div class="faq">
+<details><summary>Apakah SAGA SMP sudah bisa disewa?</summary><p>Belum. Ini adalah prototipe tampilan website. Belum ada server publik, sistem akun, pembayaran, atau aktivasi server yang berjalan.</p></details>
+<details><summary>Apakah ini mendukung Minecraft Java?</summary><p>Rancangan awal ini khusus Minecraft Bedrock Edition.</p></details>
+<details><summary>Kapan server bisa online 24 jam?</summary><p>Setelah tersedia VPS atau dedicated server yang sesuai, panel dikonfigurasi, keamanan disiapkan, dan koneksi diuji.</p></details>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b class="brand">SAGA<span style="color:var(--gold)">SMP</span></b><div style="margin-top:8px">Minecraft Bedrock Hosting — project prototype</div></div><div>© 2026 SAGA SMP. Independent hosting project.</div></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modalbox"><button class="close" onclick="closeModal()" aria-label="Tutup">×</button><span class="eyebrow">SAGA SMP</span><h3 id="modalTitle">Paket dipilih</h3><p>Terima kasih sudah tertarik. Pemesanan belum tersedia karena server dan sistem pembayaran belum dihubungkan. Ini masih prototipe desain.</p><span class="pill">BEDROCK</span><span class="pill">BELUM AKTIF</span><p><button class="btn secondary" onclick="closeModal()">Mengerti</button></p></div></div>
+<script>
+function showPlan(name){document.getElementById('modalTitle').textContent='Paket '+name;document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script>
+</body></html>
